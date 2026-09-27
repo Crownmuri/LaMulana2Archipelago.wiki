@@ -77,7 +77,7 @@ By intentionally taking damage from enemies or Bombs as you drop from the ladder
 > [HOM B-4] Nemean Lion Right Item Pot<br>
 > [HOM E-2] Crusher Trap Hidden Coin Pot<br>
 * Adjustment: looser `CanUse(Bomb)` logic<p>
-By jumping before throwing a Bomb, you can nullify the knockback that normally happens upon taking damage.
+By jumping and throwing a Bomb as you fall, the knockback makes you go forwards instead of backwards, preventing a screen transition which would've reset the damage on the breakable wall otherwise. (You can also do this at the DSLM chest that requires bombs to prevent falling into the spikes behind you)
 
 <img width="960" height="540" alt="LaMulana2_2026-09-27_20-36-53" src="https://github.com/user-attachments/assets/a4406a9d-ea71-473f-be57-ee3b3ea564f0" />
 
@@ -90,7 +90,7 @@ By jumping before throwing a Bomb, you can nullify the knockback that normally h
 > [EPD C-7] Blikjandabol Lava Drop Item Pot<br>
 
 * Adjustment: drop some/all movement logic<p>
-Some crusher traps can be completely bypassed with well timed jumps, as collision detection will cause the crusher to push Lumisa forward instead of flattening her. 
+Some crusher traps can be completely bypassed with well timed jumps, as collision detection will cause the crusher to push Lumisa forward instead of flattening her while she's airborne. 
 
 <img width="960" height="540" alt="LaMulana2_2026-09-27_20-45-31" src="https://github.com/user-attachments/assets/054bfb55-f5fb-48b8-aeab-dbcfad8422a6" />
 <img width="960" height="540" alt="LaMulana2_2026-09-27_21-06-02" src="https://github.com/user-attachments/assets/2e9bf537-54d4-4354-8e27-3804c914e40e" />
@@ -108,7 +108,7 @@ With a precise jump (near pixel perfect), you can jump from G-6 to the Birth Sig
 
 With Grapple Claw:
 <img width="960" height="540" alt="LaMulana2_2026-09-27_21-56-45" src="https://github.com/user-attachments/assets/684c31f4-d525-43fa-9cd8-520409236a38" />
-Without Grapple Claw:
+Without Grapple Claw (hard):
 <img width="960" height="540" alt="LaMulana2_2026-09-27_21-24-57" src="https://github.com/user-attachments/assets/f588ffc9-32d5-4159-bcd8-064bd7d7e2e3" />
 
 ## Precise Jump in Hall of Malice
