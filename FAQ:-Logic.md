@@ -83,27 +83,28 @@ By jumping before throwing a Bomb, you can nullify the knockback that normally h
 
 ## Jump past Crusher Traps
 > [SFG A-5] Hydlit Shop 1 / 2 / 3 / Glossary<br>
+> [TS F-3] Flare Gun Weapon Vault<br>
 > [DSLM B-6] Money Fairy access + NPC Glossary<br>
 > [EPD E-5] Anubis Trials + Glossary<br>
 > [EPD C-6] Blikjandabol Lava Drop Coin Pot<br>
 > [EPD C-7] Blikjandabol Lava Drop Item Pot<br>
-> [TS F-3] Flare Gun Weapon Vault<br>
+
 * Adjustment: drop some/all movement logic<p>
 Some crusher traps can be completely bypassed with well timed jumps, as collision detection will cause the crusher to push Lumisa forward instead of flattening her. 
 
 <img width="960" height="540" alt="LaMulana2_2026-09-27_20-45-31" src="https://github.com/user-attachments/assets/054bfb55-f5fb-48b8-aeab-dbcfad8422a6" />
+<img width="960" height="540" alt="LaMulana2_2026-09-27_21-06-02" src="https://github.com/user-attachments/assets/2e9bf537-54d4-4354-8e27-3804c914e40e" />
 <img width="960" height="540" alt="LaMulana2_2026-09-27_20-50-55" src="https://github.com/user-attachments/assets/5d5c6bac-82ea-4844-95ad-41f56ee1c8b2" />
 <img width="960" height="540" alt="LaMulana2_2026-09-27_20-48-41" src="https://github.com/user-attachments/assets/9e1397c6-92be-4771-a534-be43854b457f" />
-<img width="960" height="540" alt="LaMulana2_2026-09-27_21-06-02" src="https://github.com/user-attachments/assets/2e9bf537-54d4-4354-8e27-3804c914e40e" />
 
-## Precise Jump in Immortal Battlefield
+## Extremely Precise Jump in Immortal Battlefield
 > [IB F-6] Submerged Sigil Chest<br>
 > [IB F-6] Submerged Sigil Weight Pot<br>
 > [IB E-6] Jormungand Mural Item Pot<br>
 > [IB E-6] NPC Glossary (Yama)<br>
 > [IB] Enemy Glossary (Kraken) in IBMain<br>
 * Adjustment: removed dependency on either `Has(Feather)` or `Has(Grapple Claw)`  <p>
-With a precise jump, you can jump from G-6 to the Birth Sigil alcove without any additional items. 
+With a precise jump (near pixel perfect), you can jump from G-6 to the Birth Sigil alcove without any additional items. 
 
 With Grapple Claw:
 <img width="960" height="540" alt="LaMulana2_2026-09-27_21-56-45" src="https://github.com/user-attachments/assets/684c31f4-d525-43fa-9cd8-520409236a38" />
@@ -121,7 +122,7 @@ With a well-timed jump, you can just get to the chest without getting crushed or
 > [HL B-1] Heaven's Labyrinth Weapon Vault<br>
 > [HL B-1] Weapon Vault Coin Pot<br>
 * Adjustment: added `CanReach(HLGate) and Feather` as an option<p>
-You can reach the ledge with a well timed double jump as long as you don't bump your head on the pillar before it. This bypasses the need to chant Heaven to adjust the water level, and subsequently beat Glasya-Labolas to get back to the Chaos room. 
+You can reach the ledge with a well timed double jump as long as you don't bump your head on the pillar before it. This bypasses the need to chant Heaven to adjust the water level, and subsequently beat Glasya-Labolas to get back to the Chaos room. This trick can be done on both sides.
 
 <img width="960" height="540" alt="LaMulana2_2026-09-27_21-34-18" src="https://github.com/user-attachments/assets/055b9f9c-8d72-4276-bfcf-c093239238dd" />
 
