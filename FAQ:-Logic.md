@@ -102,7 +102,7 @@ Some crusher traps can be completely bypassed with well timed jumps, as collisio
 > [IB E-6] Jormungand Mural Item Pot<br>
 > [IB E-6] NPC Glossary (Yama)<br>
 > [IB] Enemy Glossary (Kraken) in IBMain<br>
-* Adjustment: removed `Has(Grapple Claw)` <p>
+* Adjustment: removed dependency on either `Has(Feather)` or `Has(Grapple Claw)`  <p>
 With a precise jump, you can jump from G-6 to the Birth Sigil alcove without any additional items. 
 
 With Grapple Claw:
