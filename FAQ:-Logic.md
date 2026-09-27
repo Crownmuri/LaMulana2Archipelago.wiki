@@ -68,9 +68,12 @@ Pots that cannot normally be broken from point blank range by certain subweapons
 > [IB B-6] Glossary at Left-side Long Ladder<br>
 > [DSLM C-4] Glossary in Breakable Wall to Atum<br>
 * Adjustment: either `True` or `CanUse(Bomb)` added<p>
-By intentionally taking damage from enemies or Bombs, you gain horizontal momentum to land on adjacent platforms. 
+By intentionally taking damage from enemies or Bombs as you drop from the ladder, you gain horizontal momentum to land on adjacent platforms. 
 
 <img width="960" height="540" alt="LaMulana2_2026-09-27_20-28-35" src="https://github.com/user-attachments/assets/1966cd71-5ff0-4d9d-aae5-229fe7f79b67" />
+<img width="960" height="540" alt="LaMulana2_2026-09-27_21-45-01" src="https://github.com/user-attachments/assets/9d06acc1-4dc6-4084-833d-cbedc095dc9e" />
+
+
 
 ## Avoid Knockback with Bombs
 > [HOM B-4] Nemean Lion Right Item Pot<br>
