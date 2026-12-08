@@ -136,9 +136,8 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Roots of Yggdrasil: Main | B-1, D-1 | `HorizontalAttack and (IsDead(Ratatoskr 1) or IsDead(Nidhogg) or WorldLevel(5))` |
-| **Hard only** | Roots of Yggdrasil: Main | C-2\*\*, C-4\*\*, E-3\*\*, G-1\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Roots of Yggdrasil: Left Switch Gate | A-1\*\* | `HorizontalAttack and WorldLevel(5)` |
+| **Normal** | Roots of Yggdrasil: Main | B-1, C-2\*\*, C-4\*\*, D-1, E-3\*\*, G-1\*\* | `HorizontalAttack and (IsDead(Ratatoskr 1) or IsDead(Nidhogg) or WorldLevel(5))` |
+| **Hard only** | Roots of Yggdrasil: Left Switch Gate | A-1\*\* | `HorizontalAttack and WorldLevel(5)` |
 |  | Roots of Yggdrasil: Bottom | C-6\*\* | `HorizontalAttack and WorldLevel(5)` |
 |  | Divine Fortress: Main | A-4\*\*, B-4\*\* | `WorldLevel(5)` |
 
@@ -264,12 +263,11 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Annwfn: Main | B-5\*, D-5\* | `WorldLevel(2)` |
+| **Normal** | Annwfn: Main | B-3\*\*, B-5\*, D-5\*, E-5\*\* | `WorldLevel(2)` |
 |  | Immortal Battlefield: Right | G-6 (E-6, F-6) | `(HorizontalAttack and CanWarp) or IsDead(Cetus)`<br>Tricky: `True` |
 |  | Icefire Treetop: Bottom | D-4\*, E-4\* | `HorizontalAttack and WorldLevel(2)` |
 |  | Icefire Treetop: Right | F-1, F-4, G-3 | `HorizontalAttack` |
 |  | Icefire Treetop: Right Left Ladder | F-1 | `HorizontalAttack` |
-| **Hard only** | Annwfn: Main | B-3\*\*, E-5\*\* | Same as the Normal row (extra rooms from world level 5) |
 
 ---
 
@@ -290,11 +288,9 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
 | **Normal** | Icefire Treetop: Entrance | D-3\* | `WorldLevel(2)` |
-|  | Icefire Treetop: Bottom | C-4, D-4\*, D-5\*, E-4\* | `True` |
+|  | Icefire Treetop: Bottom | C-4, D-4\*, D-5\*, E-4\*, E-5\*\* | `True` |
 |  | Icefire Treetop: Left | A-2, B-2, B-4 | `True` |
-|  | Icefire Treetop: Right | E-1, E-2, F-3, F-4\*, G-1, G-2 | `True` |
-| **Hard only** | Icefire Treetop: Bottom | E-5\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Icefire Treetop: Right | E-3\*\*, F-2\*\* | Same as the Normal row (extra rooms from world level 5) |
+|  | Icefire Treetop: Right | E-1, E-2, E-3\*\*, F-2\*\*, F-3, F-4\*, G-1, G-2 | `True` |
 
 ---
 
@@ -375,17 +371,12 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Shrine of the Frost Giants: Main | C-3, C-4, E-5 | `True` |
-|  | Shrine of the Frost Giants: Grail | B-6\*, C-5, D-6\*, E-7 | `True` |
-|  | Shrine of the Frost Giants: Left | A-5, A-6, B-4 | `True` |
-|  | Shrine of the Frost Giants: Top | C-3 | `True` |
-|  | Shrine of the Frost Giants: Balor | D-2, E-1\* | `HorizontalAttack` |
+| **Normal** | Shrine of the Frost Giants: Main | C-3, C-4, D-3\*\*, E-4\*\*, E-5 | `True` |
+|  | Shrine of the Frost Giants: Grail | B-6\*, C-5, C-6\*\*, D-6\*, E-7 | `True` |
+|  | Shrine of the Frost Giants: Left | A-4\*\*, A-5, A-6, B-4 | `True` |
+|  | Shrine of the Frost Giants: Top | C-2\*\*, C-3 | `True` |
+|  | Shrine of the Frost Giants: Balor | C-2\*\*, D-2, E-1\* | `HorizontalAttack` |
 |  | Shrine of the Frost Giants: Blood | C-1 | `HorizontalAttack` |
-| **Hard only** | Shrine of the Frost Giants: Main | D-3\*\*, E-4\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Shrine of the Frost Giants: Grail | C-6\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Shrine of the Frost Giants: Left | A-4\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Shrine of the Frost Giants: Top | C-2\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Shrine of the Frost Giants: Balor | C-2\*\* | Same as the Normal row (extra rooms from world level 5) |
 
 ---
 
@@ -405,13 +396,11 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Shrine of the Frost Giants: Main | C-4, D-5 | `True` |
-|  | Shrine of the Frost Giants: Grail | C-6, D-6 | `True` |
+| **Normal** | Shrine of the Frost Giants: Main | C-4, D-4\*\*, D-5, E-4\*\* | `True` |
+|  | Shrine of the Frost Giants: Grail | B-6\*\*, C-5\*\*, C-6, D-6, D-7\*\* | `True` |
 |  | Shrine of the Frost Giants: Left | A-5, A-6, B-4 | `True` |
 |  | Shrine of the Frost Giants: Blood Tezcatlipoca | A-1 | `IsDead(Tezcatlipoca)` |
-| **Hard only** | Shrine of the Frost Giants: Main | D-4\*\*, E-4\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Shrine of the Frost Giants: Grail | B-6\*\*, C-5\*\*, D-7\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Shrine of the Frost Giants: Top | C-2\*\* | `WorldLevel(5)` |
+| **Hard only** | Shrine of the Frost Giants: Top | C-2\*\* | `WorldLevel(5)` |
 |  | Shrine of the Frost Giants: Balor | C-2\*\*, D-2\*\* | `HorizontalAttack and WorldLevel(5)` |
 
 ---
@@ -537,11 +526,11 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Immortal Battlefield: Right | I-6 | `Has(Perfume)` |
-|  | Icefire Treetop: Bottom | C-4\*, E-4\* | `Has(Perfume) and WorldLevel(2)` |
+| **Normal** | Immortal Battlefield: Right | G-5\*\*, I-6 | `Has(Perfume)` |
+|  | Icefire Treetop: Bottom | C-4\*, C-5\*\*, E-4\*, E-5\*\* | `Has(Perfume) and WorldLevel(2)` |
 |  | Icefire Treetop: Sinmara | C-3\* | `Has(Perfume) and HorizontalAttack and WorldLevel(2)` |
 |  | Icefire Treetop: Left | A-2\*, B-1\*, B-2\* | `Has(Perfume) and WorldLevel(2)` |
-|  | Icefire Treetop: Right | F-3\* | `Has(Perfume) and HorizontalAttack and WorldLevel(2)` |
+|  | Icefire Treetop: Right | E-1\*\*, F-3\* | `Has(Perfume) and HorizontalAttack and WorldLevel(2)` |
 |  | Takamagahara Shrine: Entrance | D-1 | `Has(Perfume) and (Has(Knife) or Has(Katana) or Has(Rapier) or Has(Axe) or CanUse(Rolling Shuriken) or CanUse(Earth Spear) or CanUse(Caltrops) or CanUse(Bomb) or (Has(Leather Whip) and (Has(Spaulder) or Has(Vajra))))` |
 |  | Takamagahara Shrine: Main | C-4, C-5, D-3, D-4, D-5 | `Has(Perfume)` |
 |  | Takamagahara Shrine: Left | B-4, C-2, C-3, C-4 | `Has(Perfume)` |
@@ -558,11 +547,8 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 |  | Ancient Chaos: Blood | C-1 | `Has(Perfume)` |
 | **Hard only** | Immortal Battlefield: Top Left | C-1\*\* | `(Has(Glove) or Has(Feather) or (CanReach(IBTop) and CanWarp and (CanUse(Earth Spear) or CanUse(Chakram) or CanUse(Bomb) or CanUse(Rolling Shuriken) or CanUse(Caltrops) or (Has(Gale Fibula) and HorizontalAttack)))) and Has(Perfume) and WorldLevel(5)` |
 |  | Immortal Battlefield: Main | D-5\*\*, D-6\*\* | `Has(Perfume) and WorldLevel(5)` |
-|  | Immortal Battlefield: Right | G-5\*\* | Same as the Normal row (extra rooms from world level 5) |
 |  | Immortal Battlefield: Bottom | C-6\*\*, D-7\*\* | `Has(Perfume) and WorldLevel(5)` |
 |  | Immortal Battlefield: Left | A-6\*\* | `Has(Perfume) and WorldLevel(5)` |
-|  | Icefire Treetop: Bottom | C-5\*\*, E-5\*\* | Same as the Normal row (extra rooms from world level 5) |
-|  | Icefire Treetop: Right | E-1\*\* | Same as the Normal row (extra rooms from world level 5) |
 |  | Icefire Treetop: Vidofnir | D-6\*\* | `HorizontalAttack and Has(Perfume) and WorldLevel(5)` |
 
 ---
@@ -654,9 +640,8 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Dark Lord's Mausoleum: Main | A-4, B-2, B-5\*, B-6, C-2, C-3, C-4, C-6\*, C-7, C-8, D-3, D-5\*, D-7\*, E-3, E-4\* | `HorizontalAttack` |
+| **Normal** | Dark Lord's Mausoleum: Main | A-4, B-2, B-5\*, B-6, C-2, C-3, C-4, C-5\*\*, C-6\*, C-7, C-8, D-3, D-5\*, D-7\*, E-3, E-4\* | `HorizontalAttack` |
 |  | Dark Lord's Mausoleum: Top | B-2, C-1\*, C-2 | `HorizontalAttack` |
-| **Hard only** | Dark Lord's Mausoleum: Main | C-5\*\* | Same as the Normal row (extra rooms from world level 5) |
 
 ---
 
@@ -913,10 +898,9 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 
 | Mode | Area | Rooms | Logic |
 |---|---|---|---|
-| **Normal** | Annwfn: Right | E-5\* | `HorizontalAttack and WorldLevel(2)` |
+| **Normal** | Annwfn: Right | E-4\*\*, E-5\*, F-5\*\* | `HorizontalAttack and WorldLevel(2)` |
 |  | Spiral Hell: Main | A-3, A-5, B-3, B-6, C-4, C-7, E-4 | `True` |
 | **Hard only** | Annwfn: Main | B-2\*\*, C-3\*\*, C-4\*\* | `WorldLevel(5)` |
-|  | Annwfn: Right | E-4\*\*, F-5\*\* | Same as the Normal row (extra rooms from world level 5) |
 |  | Gate of the Dead: Main | C-4\*\*, F-5\*\* | `WorldLevel(5)` |
 |  | Dark Lord's Mausoleum: Main | A-4\*\*, B-5\*\*, B-7\*\*, C-3\*\*, C-4\*\*, C-6\*\*, D-4\*\* | `WorldLevel(5)` |
 |  | Dark Lord's Mausoleum: Top | B-1\*\* | `HorizontalAttack and WorldLevel(5)` |
