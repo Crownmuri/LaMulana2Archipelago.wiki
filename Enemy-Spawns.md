@@ -1,5 +1,17 @@
-Some enemies are not restricted to one area, especially when the **world level** goes up as you obtain progression items or turn on Hard Mode. 
-Normal starts at World Level 0 and goes up to 3. Hard mode starts at World Level 3 and goes up to 6.
+Where each **Enemy Glossary** enemy can be found, and what the logic expects you to have to kill it there.
+
+## Summary
+
+- **WorldLevel(n)**: Obtaining progression items will gradually increase the difficulty, which includes enemies being added or replaced.
+- A "storyChecker" counter gains +4 for each Ankh Jewel, Crystal Skull and progression item, except for Grapple Claw (+2) and Holy Grail (+2), for a max of 200.
+- The difficulty rises by one when the following thresholds are reached: 60, 120, 190
+- **Normal** goes from WorldLevel(0) to WorldLevel(3). **Hard** starts at a higher WorldLevel(3) and ends at WorldLevel(6).
+- Triggering Ragnarok will set the storyChecker count to 250, and also makes Jotun spawn.
+- Triggering Escape will set the storyChecker count to 300.
+- Some enemies get added or replaced upon reaching WorldLevel(2) on Normal and WorldLevel(5) on Hard
+- Some enemies get replaced with Jotun upon triggering Ragnarok
+- The Enemy Glossary logic does not account for enemies that may disappear in the above 2 cases.
+- Rooms marked with an asterisk are areas where higher WorldLevel spawns may occur.
 
 ## Contents
 
