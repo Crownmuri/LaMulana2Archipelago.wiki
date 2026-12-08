@@ -1,4 +1,4 @@
-Where each **Enemy Glossary** enemy can be found, and what the logic expects you to have to kill it there.
+Where each enemy can be found, and what the logic expects you to have to obtain its **Enemy Glossary**.
 
 ## Summary
 
