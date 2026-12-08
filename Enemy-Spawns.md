@@ -375,7 +375,7 @@ Where each enemy can be found, and what the logic expects you to be able to obta
 |  | Shrine of the Frost Giants: Grail | B-6\*, C-5, C-6\*\*, D-6\*, E-7 | `True` |
 |  | Shrine of the Frost Giants: Left | A-4\*\*, A-5, A-6, B-4 | `True` |
 |  | Shrine of the Frost Giants: Top | C-2\*\*, C-3 | `True` |
-|  | Shrine of the Frost Giants: Balor | C-2\*\*, D-2, E-1\* | `HorizontalAttack` |
+|  | Shrine of the Frost Giants: Balor | D-2, E-1\* | `HorizontalAttack` |
 |  | Shrine of the Frost Giants: Blood | C-1 | `HorizontalAttack` |
 
 ---
@@ -388,7 +388,7 @@ Where each enemy can be found, and what the logic expects you to be able to obta
 |  | Shrine of the Frost Giants: Grail | B-5, B-6, C-5, D-7 | `True` |
 |  | Shrine of the Frost Giants: Left | A-4, B-5 | `True` |
 |  | Shrine of the Frost Giants: Top | C-2, C-3 | `True` |
-|  | Shrine of the Frost Giants: Balor | C-2, D-1 | `IsDead(Balor)` |
+|  | Shrine of the Frost Giants: Balor | D-1 | `IsDead(Balor)` |
 
 ---
 
@@ -401,7 +401,7 @@ Where each enemy can be found, and what the logic expects you to be able to obta
 |  | Shrine of the Frost Giants: Left | A-5, A-6, B-4 | `True` |
 |  | Shrine of the Frost Giants: Blood Tezcatlipoca | A-1 | `IsDead(Tezcatlipoca)` |
 | **Hard only** | Shrine of the Frost Giants: Top | C-2\*\* | `WorldLevel(5)` |
-|  | Shrine of the Frost Giants: Balor | C-2\*\*, D-2\*\* | `HorizontalAttack and WorldLevel(5)` |
+|  | Shrine of the Frost Giants: Balor | D-2\*\* | `HorizontalAttack and WorldLevel(5)` |
 
 ---
 
@@ -412,7 +412,7 @@ Where each enemy can be found, and what the logic expects you to be able to obta
 | **Normal** | Shrine of the Frost Giants: Grail | C-7, D-7, E-7 | `(Has(Origin Sigil) or Has(Claydoll Suit) or (PuzzleFinished(Bergelmir) and (IsDead(Fenrir) or CanStopTime)))` |
 |  | Shrine of the Frost Giants: Left | A-3, A-6 | `(HorizontalAttack and (CanWarp or PuzzleFinished(Bergelmir) or Has(Feather))) or ((HorizontalAttack and CanUse(Flare Gun)) or Has(Leather Whip) or Has(Axe) or Has(Katana) or CanUse(Earth Spear) or CanUse(Bomb) or CanUse(Caltrops))` |
 |  | Shrine of the Frost Giants: Top | C-2\*, C-3\* | `WorldLevel(2)` |
-|  | Shrine of the Frost Giants: Balor | C-2\*, E-1\* | `WorldLevel(2) and HorizontalAttack and (CanWarp or Has(Feather)) and Has(Claydoll Suit)` |
+|  | Shrine of the Frost Giants: Balor | E-1\* | `WorldLevel(2) and HorizontalAttack and Has(Claydoll Suit)` |
 |  | Shrine of the Frost Giants: Blood | C-1 | `HorizontalAttack` |
 
 ---
