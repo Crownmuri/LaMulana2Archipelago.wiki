@@ -11,7 +11,7 @@ Where each **Enemy Glossary** enemy can be found, and what the logic expects you
 - Some enemies get added or replaced upon reaching WorldLevel(2) on Normal and WorldLevel(5) on Hard
 - Some enemies get replaced with Jotun upon triggering Ragnarok
 - The Enemy Glossary logic does not account for enemies that may disappear in the above 2 cases.
-- Rooms marked with an asterisk are areas where higher WorldLevel spawns may occur.
+- Rooms with 1 `*` are WorldLevel(2) specific. Rooms with `**` are Hard Mode WorldLevel(5) specific.
 
 ## Contents
 
