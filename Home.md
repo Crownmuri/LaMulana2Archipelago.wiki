@@ -8,6 +8,8 @@ Separating the wiki into three categories:
 
 - **[Logic Related](https://github.com/Crownmuri/LaMulana2Archipelago/wiki/FAQ:-Logic)**
 
+- **[Enemy Spawns](https://github.com/Crownmuri/LaMulana2Archipelago/wiki/Enemy-Spawns)**
+
 - **[Rando Specific](https://github.com/Crownmuri/LaMulana2Archipelago/wiki/FAQ:-Rando-Changes)**
 
 - **[PopTracker](https://github.com/Crownmuri/LaMulana2Archipelago/wiki/FAQ:-Poptracker)**
